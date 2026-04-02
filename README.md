@@ -5,4 +5,7 @@ Very Late April Fools Malware By Me. Created In C#.
 Go To Releases, Then Click The "x0rlinersnoskid download" Thing.
 
 # Password:
-xor
+Go To Releases.
+
+# Note:
+This Was Made To Mock A Malware Creator Named X0rLiners.
